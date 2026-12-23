@@ -1,0 +1,4 @@
+{
+  // For tsx (tests, eval): the main config extends files that exist only after "svelte-kit sync".
+  "compilerOptions": { "target": "ES2024", "module": "NodeNext", "moduleResolution": "NodeNext", "strict": true, "allowImportingTsExtensions": true, "noEmit": true }
+}

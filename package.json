@@ -1,0 +1,39 @@
+{
+  "name": "paper-margins",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Read a research paper together with an agent that writes comments in its margins. Front-end demo with a mock agent.",
+  "engines": {
+    "node": ">=26"
+  },
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepare": "svelte-kit sync",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test": "tsx --tsconfig tsconfig.test.json --test \"src/**/*.test.ts\"",
+    "eval": "tsx --tsconfig tsconfig.test.json scripts/eval.ts"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "^4.0.2",
+    "@sveltejs/kit": "^3.7.0",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@types/node": "^26.6.12",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "@fontsource-variable/public-sans": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "pdfjs-dist": "^6.5.438"
+  }
+}
